@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titan Signal | Public Scoreboard — Calibration Record</title>
+  <meta name="description" content="Titan Signal's public calibration scoreboard: every resolved forecast, Brier score, and hit rate, published whether it flatters us or not.">
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    .stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:2rem; margin:3rem 0; }
+    .stat { background:var(--glass-bg); border:1px solid var(--glass-border); border-radius:16px; padding:2rem; }
+    .stat .num { font-size:2.6rem; font-weight:800; color:#fff; letter-spacing:-0.02em; }
+    table { width:100%; border-collapse:collapse; margin:1.5rem 0 3rem 0; font-size:0.95rem; }
+    th, td { text-align:left; padding:0.7rem 0.9rem; border-bottom:1px solid var(--glass-border); color:var(--text-main); }
+    th { font-family:var(--font-mono); font-size:0.75rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--accent-cyan); }
+    .bar { height:10px; background:rgba(255,255,255,0.08); border-radius:6px; overflow:hidden; margin:0.8rem 0 0.4rem 0; }
+    .bar > div { height:100%; background:var(--accent-cyan); }
+    .honest { border:1px solid rgba(255,93,115,0.45); background:rgba(255,93,115,0.06); border-radius:16px; padding:2rem; margin:3rem 0; }
+    .honest p { color:var(--text-main); max-width:760px; }
+    nav.top a { color:var(--text-muted); text-decoration:none; font-family:var(--font-mono); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; margin-left:1.5rem; }
+    nav.top a:hover { color:var(--accent-cyan); }
+  </style>
+</head>
+<body>
+
+  <header class="container">
+    <div class="logo">Titan<span>Signal</span></div>
+    <nav class="top">
+      <a href="index.html">Home</a>
+      <a href="forecasting.html">Forecasting</a>
+      <a href="scoreboard.html">Scoreboard</a>
+      <a href="mailto:gary@titansignal.io" class="btn" style="margin-top: 0; padding: 0.5rem 1rem;">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="padding: 6rem 0 2rem 0;">
+      <div class="mono">Public Scoreboard / Calibration Record</div>
+      <h1 style="font-size: 3rem;">The Numbers, Whether They Flatter Us or Not.</h1>
+      <p>Every forecast our engine resolves is scored and published here — Brier score, hit rate, and the market-consensus baseline we have to beat. This page is generated directly from the engine's data files by <span class="mono" style="text-transform:none;">scripts/regenerate_scoreboard.py</span>. Nothing is hand-picked and nothing is backtested into existence.</p>
+    </section>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="mono">Resolved Forecasts</div><div class="num">7</div><p style="font-size:0.95rem;">41 legacy forecasts still unresolved and excluded.</p></div>
+      <div class="stat"><div class="mono">Brier Score (lower is better)</div><div class="num">0.4730</div><p style="font-size:0.95rem;">Predicting 50% on everything scores 0.250.</p></div>
+      <div class="stat"><div class="mono">Hit Rate (right side of 0.5)</div><div class="num">28.6%</div><p style="font-size:0.95rem;">2 of 7 forecasts on the correct side of 50%.</p></div>
+      <div class="stat"><div class="mono">Market-Consensus Baseline Brier</div><div class="num">0.3488</div><p style="font-size:0.95rem;">The score for simply copying the market price (n=7). This is the bar.</p></div>
+    </div>
+
+    <div class="honest">
+      <div class="mono" style="color:#ff5d73; margin-bottom: 1rem;">Read This First</div>
+      <p><strong>Right now, our published record is worse than the market baseline.</strong> Brier 0.4730 vs the baseline's 0.3488, on a thin sample of 7 resolved forecasts. That is exactly why the probability feed is not for sale yet — see the gate below. Legacy paper bets on the right side (side-aware): 1 of 7 (14.3%). The old system sometimes traded against its own forecasts — one of the flaws the current engine was rebuilt to remove.</p>
+    </div>
+
+    <section style="margin: 4rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">The Gate</div>
+      <h2 style="font-size: 2rem;">Early Access Opens When the Numbers Earn It.</h2>
+      <p style="max-width: 760px;">Two conditions, both public, both checked against this page's own data. Gate status: <strong style="color:#fff;">CLOSED</strong>.</p>
+      <table>
+        <tr><th>Condition</th><th>Where we stand</th><th>Status</th></tr>
+        <tr><td>At least 100 resolved forecasts published</td><td>7 / 100</td><td><span style="color:#ff5d73;">NOT MET</span></td></tr>
+        <tr><td>A forecasting agent's Brier score beats the market-consensus baseline</td><td>Best agent Brier vs its baseline is shown in the per-agent table below</td><td><span style="color:#ff5d73;">NOT MET</span></td></tr>
+      </table>
+      <div class="bar"><div style="width: 7.0%;"></div></div>
+      <p style="font-size:0.95rem;">Progress to 100 resolved forecasts: 7 / 100.</p>
+    </section>
+
+    <section style="margin: 4rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">Per-Agent Record</div>
+      <h2 style="font-size: 2rem;">Every Forecaster, Scored Separately.</h2>
+      <table>
+        <tr><th>Agent</th><th>Resolved</th><th>Brier</th><th>Log-loss</th><th>Hit rate</th><th>Its baseline Brier</th></tr>
+        <tr><td>titan_composite (pre-Ergo consensus)</td><td>7</td><td>0.4730</td><td>1.2563</td><td>28.6%</td><td>0.3488</td></tr>
+<tr><td>ergo_forecaster (Amazon Ergo)</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+
+      </table>
+      <p style="max-width: 760px;"><strong style="color:#fff;">Ergo forecaster:</strong> the Amazon Ergo agent was added on Dec 1, 2026 and is accumulating its own record from zero. Resolved so far: 0. Next scoring milestone: 25 resolutions (0 so far). Milestones publish at 25 / 50 / 75 / 100. Until it has resolutions, it claims no score at all — that is the honest state, shown as 0 / pending rather than dressed up.</p>
+    </section>
+
+    <section style="margin: 4rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">Reliability</div>
+      <h2 style="font-size: 2rem;">When We Say X%, Does It Happen X% of the Time?</h2>
+      <table>
+        <tr><th>Predicted probability bin</th><th>n</th><th>Mean predicted</th><th>Observed YES frequency</th></tr>
+        <tr><td>0.1-0.2</td><td>4</td><td>0.170</td><td>1.000</td></tr>
+<tr><td>0.2-0.3</td><td>1</td><td>0.201</td><td>0.000</td></tr>
+<tr><td>0.3-0.4</td><td>1</td><td>0.387</td><td>1.000</td></tr>
+<tr><td>0.6-0.7</td><td>1</td><td>0.635</td><td>1.000</td></tr>
+
+      </table>
+    </section>
+
+    <section style="margin: 4rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">The Record Itself</div>
+      <h2 style="font-size: 2rem;">Every Resolved Forecast.</h2>
+      <table>
+        <tr><th>Market</th><th>Our P(YES)</th><th>Market mid</th><th>Resolved</th></tr>
+        <tr><td style='word-break:break-all;'>KXNEXTROMANIAPM-45JAN01-LNIC</td><td>0.635</td><td>0.955</td><td>YES</td></tr>
+<tr><td style='word-break:break-all;'>KXOAIANTH-40-ANTH</td><td>0.387</td><td>0.550</td><td>YES</td></tr>
+<tr><td style='word-break:break-all;'>KXBOND-30-CAL</td><td>0.201</td><td>0.660</td><td>NO</td></tr>
+<tr><td style='word-break:break-all;'>KXCEONVDA-01JAN33-01JUL27</td><td>0.123</td><td>0.245</td><td>YES</td></tr>
+<tr><td style='word-break:break-all;'>KXCEONVDA-01JAN33-01JAN28</td><td>0.163</td><td>0.325</td><td>YES</td></tr>
+<tr><td style='word-break:break-all;'>KXCEONVDA-01JAN33-01JAN29</td><td>0.199</td><td>0.395</td><td>YES</td></tr>
+<tr><td style='word-break:break-all;'>KXCEONVDA-01JAN33-01JAN33</td><td>0.194</td><td>0.360</td><td>YES</td></tr>
+
+      </table>
+      <p style="max-width: 760px; font-size: 0.95rem;">Methodology: Brier score is the mean squared error of the probability forecast against the 0/1 outcome (lower is better). Hit rate counts forecasts on the correct side of 0.5. The baseline scores the market mid at forecast time as if it were the forecast. All data comes from the paper-trading engine — no live money has ever traded on these numbers. Forecasts are research, not financial advice.</p>
+      <p style="font-size: 0.85rem;">Scoreboard generated 2026-12-02 09:55 UTC from the engine's data files. Machine-readable version: <a href="scoreboard-data.json" style="color: var(--accent-cyan);">scoreboard-data.json</a>.</p>
+    </section>
+
+    <section style="margin: 6rem 0; text-align: center; border-top: 1px solid var(--glass-border); padding-top: 6rem;">
+      <div class="mono" style="margin-bottom: 1rem;">Early Access</div>
+      <h2 style="font-size: 2rem;">Watch the Record. Join the Waitlist.</h2>
+      <p style="margin: 0 auto;">The calibrated-probability feed opens when the gate above clears — not before.</p>
+      <a href="forecasting.html" class="btn" style="margin-top: 3rem;">Join the Waitlist</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="mono" style="color: var(--text-muted); font-size: 0.75rem;">© 2026 Titan Signal Inc. | Public Scoreboard</div>
+    </div>
+  </footer>
+
+</body>
+</html>

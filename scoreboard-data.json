@@ -1,0 +1,175 @@
+{
+  "generated_at_utc": "2026-12-02 09:55 UTC",
+  "sources": {
+    "legacy_signals": "/home/hatch/workspace/kalshi-trader-v2/backtests/v0-paper-replay-2026-11-17/v0-signals.jsonl",
+    "legacy_resolutions": "/home/hatch/workspace/kalshi-trader/logs/resolutions.jsonl",
+    "live_signals": "/home/hatch/workspace/kalshi-trader-v2/signals/titan_signals.jsonl",
+    "live_signals_read": 0,
+    "legacy_signals_read": 48,
+    "legacy_unresolved_skipped": 41
+  },
+  "overall": {
+    "n": 7,
+    "brier": 0.473,
+    "log_loss": 1.2563,
+    "hit_rate_pct": 28.6,
+    "hits": 2,
+    "baseline_n": 7,
+    "baseline_brier": 0.3488
+  },
+  "per_agent": {
+    "titan_composite (pre-Ergo consensus)": {
+      "n": 7,
+      "brier": 0.473,
+      "log_loss": 1.2563,
+      "hit_rate_pct": 28.6,
+      "hits": 2,
+      "baseline_n": 7,
+      "baseline_brier": 0.3488
+    }
+  },
+  "ergo": {
+    "n": 0,
+    "brier": null,
+    "log_loss": null,
+    "hit_rate_pct": null,
+    "hits": 0,
+    "baseline_n": 0,
+    "baseline_brier": null
+  },
+  "paper_bets_side_aware": {
+    "n": 7,
+    "correct": 1,
+    "pct": 14.3
+  },
+  "reliability_bins": [
+    {
+      "bin": "0.0-0.1",
+      "n": 0,
+      "mean_predicted": null,
+      "observed_freq": null
+    },
+    {
+      "bin": "0.1-0.2",
+      "n": 4,
+      "mean_predicted": 0.17,
+      "observed_freq": 1.0
+    },
+    {
+      "bin": "0.2-0.3",
+      "n": 1,
+      "mean_predicted": 0.201,
+      "observed_freq": 0.0
+    },
+    {
+      "bin": "0.3-0.4",
+      "n": 1,
+      "mean_predicted": 0.387,
+      "observed_freq": 1.0
+    },
+    {
+      "bin": "0.4-0.5",
+      "n": 0,
+      "mean_predicted": null,
+      "observed_freq": null
+    },
+    {
+      "bin": "0.5-0.6",
+      "n": 0,
+      "mean_predicted": null,
+      "observed_freq": null
+    },
+    {
+      "bin": "0.6-0.7",
+      "n": 1,
+      "mean_predicted": 0.635,
+      "observed_freq": 1.0
+    },
+    {
+      "bin": "0.7-0.8",
+      "n": 0,
+      "mean_predicted": null,
+      "observed_freq": null
+    },
+    {
+      "bin": "0.8-0.9",
+      "n": 0,
+      "mean_predicted": null,
+      "observed_freq": null
+    },
+    {
+      "bin": "0.9-1.0",
+      "n": 0,
+      "mean_predicted": null,
+      "observed_freq": null
+    }
+  ],
+  "gate": {
+    "min_resolved": 100,
+    "resolved": 7,
+    "count_ok": false,
+    "skill_ok": false,
+    "open": false,
+    "beats_baseline_by_agent": {
+      "titan_composite (pre-Ergo consensus)": false
+    }
+  },
+  "resolved_forecasts": [
+    {
+      "ticker": "KXNEXTROMANIAPM-45JAN01-LNIC",
+      "timestamp": "2026-10-17T01:46:20.243367+00:00",
+      "agent": "titan_composite (pre-Ergo consensus)",
+      "probability": 0.6346,
+      "market_mid": 0.9550000000000001,
+      "outcome": 1
+    },
+    {
+      "ticker": "KXOAIANTH-40-ANTH",
+      "timestamp": "2026-10-30T21:22:22.705833+00:00",
+      "agent": "titan_composite (pre-Ergo consensus)",
+      "probability": 0.3871,
+      "market_mid": 0.55,
+      "outcome": 1
+    },
+    {
+      "ticker": "KXBOND-30-CAL",
+      "timestamp": "2026-11-04T22:02:53.205975+00:00",
+      "agent": "titan_composite (pre-Ergo consensus)",
+      "probability": 0.2006,
+      "market_mid": 0.66,
+      "outcome": 0
+    },
+    {
+      "ticker": "KXCEONVDA-01JAN33-01JUL27",
+      "timestamp": "2026-11-09T16:32:59.503312+00:00",
+      "agent": "titan_composite (pre-Ergo consensus)",
+      "probability": 0.1231,
+      "market_mid": 0.245,
+      "outcome": 1
+    },
+    {
+      "ticker": "KXCEONVDA-01JAN33-01JAN28",
+      "timestamp": "2026-11-09T16:32:59.925455+00:00",
+      "agent": "titan_composite (pre-Ergo consensus)",
+      "probability": 0.1633,
+      "market_mid": 0.325,
+      "outcome": 1
+    },
+    {
+      "ticker": "KXCEONVDA-01JAN33-01JAN29",
+      "timestamp": "2026-11-09T16:33:00.514028+00:00",
+      "agent": "titan_composite (pre-Ergo consensus)",
+      "probability": 0.1985,
+      "market_mid": 0.395,
+      "outcome": 1
+    },
+    {
+      "ticker": "KXCEONVDA-01JAN33-01JAN33",
+      "timestamp": "2026-11-09T18:46:03.626137+00:00",
+      "agent": "titan_composite (pre-Ergo consensus)",
+      "probability": 0.1935,
+      "market_mid": 0.36,
+      "outcome": 1
+    }
+  ]
+}

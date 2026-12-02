@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titan Signal | Forecasting — Calibrated Probabilities for Prediction-Market Traders</title>
+  <meta name="description" content="Titan Signal Forecasting: a forthcoming calibrated-probability feed for prediction-market traders. Early access only — the feed opens when our published calibration record earns it.">
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    .badge { display:inline-block; font-family:var(--font-mono); font-size:0.8rem; letter-spacing:0.05em; text-transform:uppercase; color:#000; background:var(--accent-cyan); border-radius:6px; padding:0.35rem 0.8rem; font-weight:bold; }
+    .gate { border:1px solid rgba(0,240,255,0.35); background:rgba(0,240,255,0.04); border-radius:16px; padding:2.5rem; margin:3rem 0; }
+    .gate p, .gate li { color:var(--text-main); max-width:760px; }
+    .gate ul { margin:1rem 0 1rem 1.2rem; }
+    form.waitlist { max-width:640px; margin:2.5rem auto 0 auto; text-align:left; }
+    form.waitlist label { display:block; font-family:var(--font-mono); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--accent-cyan); margin:1.2rem 0 0.4rem 0; }
+    form.waitlist input, form.waitlist textarea { width:100%; padding:0.8rem 1rem; background:var(--glass-bg); border:1px solid var(--glass-border); border-radius:8px; color:var(--text-main); font-family:var(--font-sans); font-size:1rem; }
+    form.waitlist input:focus, form.waitlist textarea:focus { outline:none; border-color:var(--accent-cyan); }
+    nav.top a { color:var(--text-muted); text-decoration:none; font-family:var(--font-mono); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; margin-left:1.5rem; }
+    nav.top a:hover { color:var(--accent-cyan); }
+  </style>
+</head>
+<body>
+
+  <header class="container">
+    <div class="logo">Titan<span>Signal</span></div>
+    <nav class="top">
+      <a href="index.html">Home</a>
+      <a href="forecasting.html">Forecasting</a>
+      <a href="scoreboard.html">Scoreboard</a>
+      <a href="mailto:gary@titansignal.io" class="btn" style="margin-top: 0; padding: 0.5rem 1rem;">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div style="margin-bottom: 1.5rem;"><span class="badge">Early Access — Waitlist Only</span></div>
+      <div class="mono">Titan Signal Forecasting</div>
+      <h1>Calibrated Probabilities for Prediction-Market Traders.</h1>
+      <p>A probability feed for binary event markets: for each market, our engine's independent P(YES), the market price at forecast time, which agent produced it, and the calibration record behind it. Built for traders who would rather see a forecaster's scored history than its marketing.</p>
+      <p style="margin-top: 1rem;"><strong style="color:#fff;">The feed is not for sale yet.</strong> It opens when our published record clears a public bar — stated in full below, tracked live on the scoreboard.</p>
+      <div>
+        <a href="#waitlist" class="btn">Join the Waitlist</a>
+        <a href="scoreboard.html" class="btn" style="margin-left: 1rem;">See the Scoreboard</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <div class="mono" style="margin-bottom: 1rem;">The Feed</div>
+        <h3>Probabilities, Not Picks</h3>
+        <p>Each forecast is a number with a receipt: P(YES), timestamp, the market mid at the moment of the forecast, agent attribution, and rationale. No "buy/sell" calls, no return promises — a probability you can score, size against, and combine with your own models.</p>
+      </div>
+      <div class="card">
+        <div class="mono" style="margin-bottom: 1rem;">Scoring</div>
+        <h3>Every Agent, Scored in Public</h3>
+        <p>Forecasters are scored separately — Brier score, log-loss, hit rate — against the market-consensus baseline ("just copy the market"). An agent that can't beat the baseline doesn't get hidden; its numbers stay on the scoreboard.</p>
+      </div>
+      <div class="card">
+        <div class="mono" style="margin-bottom: 1rem;">Delivery</div>
+        <h3>Feed First, Opinions Never</h3>
+        <p>On launch, early-access members receive the feed as a machine-readable stream (API + file delivery) covering the markets the engine actively forecasts, with the full resolved history attached. You decide what it's worth to your book.</p>
+      </div>
+    </section>
+
+    <section style="margin: 6rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">The Gate — Stated Plainly</div>
+      <h2 style="font-size: 2rem; margin-bottom: 1rem;">We Publish Our Scoreboard. The Feed Opens When the Numbers Earn It.</h2>
+      <div class="gate">
+        <p>Most signal sellers show you a backtest. We show you a live record — including the parts that don't flatter us — and we don't take a dollar until it clears this bar:</p>
+        <ul>
+          <li><strong>At least 100 resolved forecasts</strong> published on the scoreboard, and</li>
+          <li><strong>a forecasting agent's Brier score better than the market-consensus baseline</strong> over that record.</li>
+        </ul>
+        <p>Where we stand today: <strong>7 of 100</strong> resolved forecasts, Brier <strong>0.473</strong> vs the baseline's <strong>0.3488</strong> — the gate is <strong>closed</strong>, and the current record is <em>worse</em> than simply copying the market. The Ergo forecaster added in December 2026 is accumulating its own per-agent record from zero; its milestones publish at 25 / 50 / 75 / 100 resolutions. If the numbers never earn it, the feed never opens. That's the deal, and it's the feature.</p>
+        <a href="scoreboard.html" class="btn">Read the Full Scoreboard</a>
+      </div>
+    </section>
+
+    <section style="margin: 6rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">How It Works</div>
+      <h2 style="font-size: 2rem; margin-bottom: 2rem;">Forecast. Resolve. Publish. Repeat.</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="mono" style="margin-bottom: 1rem;">01</div>
+          <h3>Independent Forecasts</h3>
+          <p>Forecasting agents — including an Amazon Ergo model that reasons from the market's question and resolution rules — estimate P(YES) independently of the market price. The engine is paper-only: no live money trades on these numbers.</p>
+        </div>
+        <div class="card">
+          <div class="mono" style="margin-bottom: 1rem;">02</div>
+          <h3>Scored on Resolution</h3>
+          <p>When a market settles, every open forecast on it is scored — Brier, log-loss, right side of 0.5 — overall and per agent, against the market-consensus baseline recorded at forecast time.</p>
+        </div>
+        <div class="card">
+          <div class="mono" style="margin-bottom: 1rem;">03</div>
+          <h3>Published Either Way</h3>
+          <p>The scoreboard regenerates from the engine's own data files. Wins, losses, and thin samples all stay up. Early access opens only when the gate clears — and the waitlist hears first.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist" style="margin: 6rem 0; text-align: center; border-top: 1px solid var(--glass-border); padding-top: 6rem;">
+      <div class="mono" style="margin-bottom: 1rem;">Waitlist</div>
+      <h2 style="font-size: 2rem;">Join the Early-Access Waitlist.</h2>
+      <p style="margin: 0 auto;">No payment, no commitment — just your place in line for the day the gate clears, plus scoreboard milestones as they land. The form opens your email client and sends to the same address this site already uses: <a href="mailto:gary@titansignal.io" style="color: var(--accent-cyan);">gary@titansignal.io</a>.</p>
+
+      <form class="waitlist" action="mailto:gary@titansignal.io" method="post" enctype="text/plain">
+        <input type="hidden" name="subject" value="Titan Signal Forecasting — waitlist">
+        <label for="wl-name">Name</label>
+        <input id="wl-name" name="name" type="text" required>
+        <label for="wl-email">Email</label>
+        <input id="wl-email" name="email" type="email" required>
+        <label for="wl-firm">Firm / Fund (optional)</label>
+        <input id="wl-firm" name="firm" type="text">
+        <label for="wl-markets">Markets you trade (optional)</label>
+        <textarea id="wl-markets" name="markets" rows="3" placeholder="e.g. Kalshi economics, sports, politics…"></textarea>
+        <button type="submit" class="btn" style="width: 100%;">Join the Waitlist</button>
+      </form>
+      <p style="margin: 1.5rem auto 0 auto; font-size: 0.9rem;">Prefer email directly? Write to <a href="mailto:gary@titansignal.io?subject=Titan%20Signal%20Forecasting%20—%20waitlist" style="color: var(--accent-cyan);">gary@titansignal.io</a> with subject “Forecasting waitlist”.</p>
+      <p style="margin: 1rem auto 0 auto; font-size: 0.85rem;">Forecasts are research, not financial advice. The engine behind this page is paper-only; no live trading is offered or implied.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="mono" style="color: var(--text-muted); font-size: 0.75rem;">© 2026 Titan Signal Inc. | Forecasting — Early Access</div>
+    </div>
+  </footer>
+
+</body>
+</html>
