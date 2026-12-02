@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-02 09:55 UTC",
+  "generated_at_utc": "2026-12-02 10:13 UTC",
   "sources": {
     "legacy_signals": "/home/hatch/workspace/kalshi-trader-v2/backtests/v0-paper-replay-2026-11-17/v0-signals.jsonl",
     "legacy_resolutions": "/home/hatch/workspace/kalshi-trader/logs/resolutions.jsonl",
     "live_signals": "/home/hatch/workspace/kalshi-trader-v2/signals/titan_signals.jsonl",
-    "live_signals_read": 0,
+    "live_signals_read": 5,
     "legacy_signals_read": 48,
     "legacy_unresolved_skipped": 41
   },
