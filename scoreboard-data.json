@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-02 10:13 UTC",
+  "generated_at_utc": "2026-12-07 19:17 UTC",
   "sources": {
     "legacy_signals": "/home/hatch/workspace/kalshi-trader-v2/backtests/v0-paper-replay-2026-11-17/v0-signals.jsonl",
     "legacy_resolutions": "/home/hatch/workspace/kalshi-trader/logs/resolutions.jsonl",
     "live_signals": "/home/hatch/workspace/kalshi-trader-v2/signals/titan_signals.jsonl",
-    "live_signals_read": 5,
+    "live_signals_read": 1,
     "legacy_signals_read": 48,
     "legacy_unresolved_skipped": 41
   },
@@ -37,6 +37,124 @@
     "baseline_n": 0,
     "baseline_brier": null
   },
+  "desk_scoreboard": {
+    "generated_at": "2026-12-07T18:52:21+00:00",
+    "outcomes_known": 186,
+    "passed": {
+      "forecasts": 58,
+      "resolved": 29,
+      "unresolved": 29,
+      "brier": 0.1286,
+      "market_brier": 0.1276,
+      "market_n": 29,
+      "brier_minus_market": 0.001
+    },
+    "skeptic_kills": {
+      "forecasts": 69,
+      "resolved": 34,
+      "unresolved": 35,
+      "brier": 0.1784,
+      "market_brier": 0.1796,
+      "market_n": 34,
+      "brier_minus_market": -0.0012
+    },
+    "risk_vetoes": {
+      "forecasts": 30,
+      "resolved": 17,
+      "unresolved": 13,
+      "brier": 0.0765,
+      "market_brier": 0.0758,
+      "market_n": 17,
+      "brier_minus_market": 0.0007
+    },
+    "stopped_total": {
+      "forecasts": 99,
+      "resolved": 51,
+      "unresolved": 48,
+      "brier": 0.1444,
+      "market_brier": 0.145,
+      "market_n": 51,
+      "brier_minus_market": -0.0006
+    },
+    "all_forecasts": {
+      "forecasts": 157,
+      "resolved": 80,
+      "brier": 0.1387
+    },
+    "gate_value": 0.0101,
+    "gate_value_note": "Brier(all desk forecasts) - Brier(passed only), over resolved markets; positive = the desk's kills/vetoes improved the book's score, negative = they filtered out better forecasts than they kept. None until at least one passed and one stopped forecast have resolved.",
+    "kill_note": "Counterfactual: a stopped forecast's Brier is what it WOULD have scored had it traded. brier_minus_market > 0 on stops means the stopped forecasts were worse than just copying the market \u2014 the stops earned their keep.",
+    "no_forecast_stops": 295,
+    "journal_entries": 394,
+    "watch": {
+      "tickers_pending_check": 259,
+      "tickers_checked": 269,
+      "newly_resolved": [
+        "KXSRBSLSPREAD-26DEC07RDNIMT-RDN4",
+        "KXROML1SPREAD-26DEC07SSGCOR-COR4",
+        "KXSRBSLTOTAL-26DEC07RDNIMT-7"
+      ],
+      "check_errors": []
+    }
+  },
+  "paper_books": [
+    {
+      "label": "Main book",
+      "state_file": "/home/hatch/workspace/kalshi-trader-v2/logs/paper_state.json",
+      "state_saved_at": "2026-12-05T23:08:30+00:00",
+      "starting_bankroll": 10000.0,
+      "cash": 10001.08,
+      "fills": 2,
+      "open_positions": 2,
+      "capital_at_risk": 106.92,
+      "realised_pnl": 0,
+      "book_value_entry_marks": 10000.0,
+      "value_vs_start": 0.0,
+      "value_vs_start_pct": 0.0
+    },
+    {
+      "label": "$100 run book",
+      "state_file": "/home/hatch/workspace/kalshi-trader-v2/logs/paper_state_run100.json",
+      "state_saved_at": "2026-12-07T11:24:40+00:00",
+      "starting_bankroll": 100.0,
+      "cash": 96.99,
+      "fills": 16,
+      "open_positions": 10,
+      "capital_at_risk": 59.25,
+      "realised_pnl": 0.24,
+      "book_value_entry_marks": 100.24,
+      "value_vs_start": 0.24,
+      "value_vs_start_pct": 0.24
+    },
+    {
+      "label": "$1,000 run book",
+      "state_file": "/home/hatch/workspace/kalshi-trader-v2/logs/paper_state_run1000.json",
+      "state_saved_at": "2026-12-07T19:07:05+00:00",
+      "starting_bankroll": 1000.0,
+      "cash": 1000.0,
+      "fills": 0,
+      "open_positions": 0,
+      "capital_at_risk": 0,
+      "realised_pnl": 0,
+      "book_value_entry_marks": 1000.0,
+      "value_vs_start": 0.0,
+      "value_vs_start_pct": 0.0
+    },
+    {
+      "label": "$10,000 run book",
+      "state_file": "/home/hatch/workspace/kalshi-trader-v2/logs/paper_state_run10000.json",
+      "state_saved_at": "2026-12-07T19:07:05+00:00",
+      "starting_bankroll": 10000.0,
+      "cash": 10000.0,
+      "fills": 0,
+      "open_positions": 0,
+      "capital_at_risk": 0,
+      "realised_pnl": 0,
+      "book_value_entry_marks": 10000.0,
+      "value_vs_start": 0.0,
+      "value_vs_start_pct": 0.0
+    }
+  ],
   "paper_bets_side_aware": {
     "n": 7,
     "correct": 1,
