@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titan Signal | Services — Subscription, Bespoke Forecasting, White-Label Desk</title>
+  <meta name="description" content="Titan Signal services: the Signal Subscription with the auditable Journal record, bespoke forecasting on your events, and the five-seat desk white-labelled under your brand. Plus the Aureqor house engine that runs the desk on a real book.">
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    .stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:2rem; margin:3rem 0; }
+    .stat { background:var(--glass-bg); border:1px solid var(--glass-border); border-radius:16px; padding:2rem; }
+    .stat .num { font-size:2.6rem; font-weight:800; color:#fff; letter-spacing:-0.02em; }
+    table { width:100%; border-collapse:collapse; margin:1.5rem 0 3rem 0; font-size:0.95rem; }
+    th, td { text-align:left; padding:0.7rem 0.9rem; border-bottom:1px solid var(--glass-border); color:var(--text-main); }
+    th { font-family:var(--font-mono); font-size:0.75rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--accent-cyan); }
+    .price { font-size:2.2rem; font-weight:800; color:#fff; letter-spacing:-0.02em; }
+    .price span { font-size:1rem; font-weight:400; color:var(--text-muted); }
+    nav.top a { color:var(--text-muted); text-decoration:none; font-family:var(--font-mono); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; margin-left:1.5rem; }
+    nav.top a:hover { color:var(--accent-cyan); }
+  </style>
+</head>
+<body>
+
+  <header class="container">
+    <div class="logo">Titan<span>Signal</span></div>
+    <nav class="top">
+      <a href="index.html">Home</a>
+      <a href="forecasting.html">Forecasting</a>
+      <a href="scoreboard.html">Scoreboard</a>
+      <a href="services.html">Services</a>
+      <a href="mailto:gary@titansignal.io" class="btn" style="margin-top: 0; padding: 0.5rem 1rem;">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="padding: 6rem 0 2rem 0;">
+      <div class="mono">Services / The Desk, Productized</div>
+      <h1 style="font-size: 3rem;">One Desk. Four Ways to Put It to Work.</h1>
+      <p>The Titan Signal desk is a five-seat forecasting operation — Scout, Base-Rate, Forecaster, Skeptic, Risk — running continuously on live event markets. Every forecast it makes, passes, kills, or vetoes is written to a hash-chained Journal whose head is anchored publicly every day. Subscribe to its output, point it at your own events, run it under your brand — or watch it run a real book in-house.</p>
+    </section>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="mono">Desk Forecasts Scored</div><div class="num">80</div><p style="font-size:0.95rem;">Resolved of 157 desk forecasts made. Every one is in the Journal — passes, kills, and vetoes alike.</p></div>
+      <div class="stat"><div class="mono">Passed Brier vs Market</div><div class="num">0.1286</div><p style="font-size:0.95rem;">Against the market's own 0.1276 on the same 29 resolved markets the desk let through. Lower is better.</p></div>
+      <div class="stat"><div class="mono">Gate Value</div><div class="num">+0.0101</div><p style="font-size:0.95rem;">How much the Skeptic's kills and the Risk seat's vetoes have improved the book's score so far.</p></div>
+      <div class="stat"><div class="mono">Journal Entries</div><div class="num">394</div><p style="font-size:0.95rem;">Hash-chained and anchored daily in this site's repository — the record existed in this form on that date, provably.</p></div>
+    </div>
+
+    <section style="margin: 4rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">The Record Behind Every Service</div>
+      <h2 style="font-size: 2rem;">The Desk, Split by Verdict.</h2>
+      <table>
+        <tr><th>Verdict</th><th>Forecasts</th><th>Resolved</th><th>Brier</th><th>Market Brier</th><th>Brier − market</th></tr>
+        <tr><td>Passed (traded)</td><td>58</td><td>29</td><td>0.1286</td><td>0.1276</td><td>+0.0010</td></tr>
+        <tr><td>Stopped — skeptic kills</td><td>69</td><td>34</td><td>0.1784</td><td>0.1796</td><td>-0.0012</td></tr>
+        <tr><td>Stopped — risk vetoes</td><td>30</td><td>17</td><td>0.0765</td><td>0.0758</td><td>+0.0007</td></tr>
+        <tr><td>All desk forecasts</td><td>157</td><td>80</td><td>0.1387</td><td>—</td><td>—</td></tr>
+      </table>
+      <p style="max-width: 760px; font-size: 0.95rem;">A stopped forecast's Brier is what it would have scored had it traded — the desk scores its own restraint. Full record, reliability tables, and every resolved forecast: <a href="scoreboard.html" style="color: var(--accent-cyan);">the public scoreboard</a>. Paper books the desk runs today:</p>
+      <table>
+        <tr><th>Book</th><th>Started with</th><th>Cash</th><th>Open positions</th><th>Realised P&amp;L</th><th>Value vs start</th></tr>
+        <tr><td>Main book</td><td>$10,000.00</td><td>$10,001.08</td><td>2</td><td>$0.00</td><td>$0.00 (+0.00%)</td></tr>
+        <tr><td>$100 run book</td><td>$100.00</td><td>$96.99</td><td>10</td><td>+$0.24</td><td>+$0.24 (+0.24%)</td></tr>
+        <tr><td>$1,000 run book</td><td>$1,000.00</td><td>$1,000.00</td><td>0</td><td>$0.00</td><td>$0.00 (+0.00%)</td></tr>
+        <tr><td>$10,000 run book</td><td>$10,000.00</td><td>$10,000.00</td><td>0</td><td>$0.00</td><td>$0.00 (+0.00%)</td></tr>
+      </table>
+      <p style="max-width: 760px; font-size: 0.95rem;">Paper only — no live money trades on these books. Scoreboard data as of 2026-12-07 19:17 UTC.</p>
+    </section>
+
+    <section id="subscribe" style="margin: 5rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">Service 01 / Signal Subscription</div>
+      <h2 style="font-size: 2rem;">The Desk's Output, Delivered as a Feed.</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>What you get</h3>
+          <p>Every forecast the desk passes, as it is made: the event, our calibrated P(YES), the market price at forecast time, and the evidence brief behind it. The full verdict split — including the Skeptic's kills and the Risk seat's vetoes, each with its recorded reason. And standing access to the Journal: the hash-chained record your own team can audit against the daily public anchor.</p>
+        </div>
+        <div class="card">
+          <h3>Who it's for</h3>
+          <p>Prediction-market traders, funds, and family offices that price event risk and want a second, independent probability — one whose entire history is published and scored, not asserted.</p>
+        </div>
+        <div class="card">
+          <div class="mono" style="margin-bottom: 1rem;">Launch Pricing</div>
+          <div class="price">$250<span> / month</span></div>
+          <p>Subscriber feed access is issued on subscription. Cancel anytime.</p>
+          <a href="https://buy.stripe.com/eVqeVf6TR0TY0Yr0HHd7q1v" class="btn" style="margin-top: 1.5rem;">Subscribe</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="bespoke" style="margin: 5rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">Service 02 / Bespoke Forecasting</div>
+      <h2 style="font-size: 2rem;">Your Events. Our Desk.</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>What you get</h3>
+          <p>Define the event set — elections, macro releases, earnings, litigation, your own internal milestones with market analogues — and the desk works it end to end: evidence briefs, base-rate anchoring, a calibrated probability, and an adversarial audit before anything reaches you. Every forecast is scored on resolution and the record is yours.</p>
+        </div>
+        <div class="card">
+          <h3>How it runs</h3>
+          <p>Scoped per engagement: event list, cadence, and delivery format set with you up front. The same five seats, the same Journal discipline — pointed at the questions your capital actually turns on.</p>
+        </div>
+        <div class="card">
+          <div class="mono" style="margin-bottom: 1rem;">Pricing</div>
+          <h3>On application</h3>
+          <p>Tell us the event set and the decision it feeds. We scope it and price it in one conversation.</p>
+          <a href="mailto:gary@titansignal.io?subject=Bespoke%20Forecasting%20—%20Application" class="btn" style="margin-top: 1.5rem;">Apply</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="white-label" style="margin: 5rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">Service 03 / White-Label Desk</div>
+      <h2 style="font-size: 2rem;">The Five-Seat Desk, Under Your Brand.</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>What you get</h3>
+          <p>The complete desk — Scout, Base-Rate, Forecaster, Skeptic, Risk — deployed as your firm's forecasting operation: your branding, your event universe, your ledger. Your clients see your record building; the machinery, the discipline, and the audit chain are ours.</p>
+        </div>
+        <div class="card">
+          <h3>How it runs</h3>
+          <p>We stand the desk up on your mandate, run it continuously, and publish its scoreboard under your name. Kills and vetoes stay visible — a record your clients can verify is worth more than one they have to take on faith.</p>
+        </div>
+        <div class="card">
+          <div class="mono" style="margin-bottom: 1rem;">Pricing</div>
+          <h3>On application</h3>
+          <p>Priced on event volume, cadence, and exclusivity. One conversation scopes it.</p>
+          <a href="mailto:gary@titansignal.io?subject=White-Label%20Desk%20—%20Application" class="btn" style="margin-top: 1.5rem;">Apply</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="aureqor" style="margin: 5rem 0;">
+      <div class="mono" style="margin-bottom: 1rem;">Service 04 / The Aureqor Engine</div>
+      <h2 style="font-size: 2rem;">The Desk, Running a Real Book.</h2>
+      <p style="max-width: 760px;">Aureqor is our house engine — the same desk, wired into Aureqor Capital's own book. Its forecasts on equity events (index levels, rate decisions, CPI prints, earnings) feed Aureqor's paper book directly, sized off the house capital plan, with the Skeptic and Risk seats holding the same kill and veto authority they hold everywhere else. On its first live pass the desk vetoed the week's index-put sale for lack of edge and killed two of five events outright — the gates work the same when the money is ours.</p>
+      <p style="max-width: 760px;"><strong style="color:#fff;">Not offered for sale.</strong> Aureqor is here because it is the strongest evidence we can show you: the desk does not perform one way for clients and another way at home. What the subscription delivers is this desk's output; what bespoke and white-label engagements rent is this desk's discipline — the same seats that told our own book "no" this week.</p>
+    </section>
+
+    <section style="margin: 6rem 0; text-align: center; border-top: 1px solid var(--glass-border); padding-top: 6rem;">
+      <div class="mono" style="margin-bottom: 1rem;">Start</div>
+      <h2 style="font-size: 2rem;">Read the Record. Then Decide.</h2>
+      <p style="margin: 0 auto;">Everything above is checkable against the public scoreboard and the anchored Journal before you spend a dollar.</p>
+      <a href="scoreboard.html" class="btn" style="margin-top: 3rem;">See the Scoreboard</a>
+      <a href="https://buy.stripe.com/eVqeVf6TR0TY0Yr0HHd7q1v" class="btn" style="margin-top: 3rem; margin-left: 1rem;">Subscribe — $250/mo</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="mono" style="color: var(--text-muted); font-size: 0.75rem;">© 2026 Titan Signal Inc. | Services</div>
+    </div>
+  </footer>
+
+</body>
+</html>
