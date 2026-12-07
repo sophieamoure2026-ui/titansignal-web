@@ -1,0 +1,8 @@
+# Titan Signal — daily journal hash anchors.
+# One line per day: YYYY-MM-DD <ledger chain-head hash> <entry count>.
+# The chain is the desk's back-office ledger (kalshi.signals.ledger),
+# derived deterministically from its canonical sources; the git commit
+# timestamp of each line is the public proof the record existed in
+# this form on that date. Regenerate/verify with:
+#   python3 scripts/anchor_journal.py --commit
+2026-12-07 1d4bb1cb6027ef717fda34d38050a1bde6bd93bbe4770b316357c06095e99697 640
