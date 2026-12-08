@@ -30,6 +30,7 @@
       <a href="scoreboard.html">Scoreboard</a>
       <a href="services.html">Services</a>
       <a href="bespoke.html">Bespoke</a>
+      <a href="whitelabel.html">White-Label</a>
       <a href="mailto:gary@titansignal.io" class="btn" style="margin-top: 0; padding: 0.5rem 1rem;">Contact</a>
     </nav>
   </header>
@@ -94,10 +95,13 @@
     <section id="intake" style="margin: 6rem 0; text-align: center; border-top: 1px solid var(--glass-border); padding-top: 6rem;">
       <div class="mono" style="margin-bottom: 1rem;">Intake</div>
       <h2 style="font-size: 2rem;">Submit Your Question.</h2>
-      <p style="margin: 0 auto;">The form opens your email client and sends to <a href="mailto:gary@titansignal.io" style="color: var(--accent-cyan);">gary@titansignal.io</a>. We confirm the question can be run as written, then the desk pass starts.</p>
+      <p style="margin: 0 auto;">Submit below and your intake goes straight to the desk's queue. We confirm the question can be run as written, then the desk pass starts.</p>
 
-      <form class="intake" action="mailto:gary@titansignal.io" method="post" enctype="text/plain">
-        <input type="hidden" name="subject" value="Bespoke Forecasting — Intake">
+      <div id="intake-ok" style="display:none; max-width:640px; margin:2rem auto 0 auto; text-align:left; border:1px solid var(--accent-cyan); border-radius:8px; padding:1rem 1.2rem;">Intake received. Your question is in the desk's queue — we reply to the email you gave us once it is confirmed runnable as written.</div>
+      <div id="intake-err" style="display:none; max-width:640px; margin:2rem auto 0 auto; text-align:left; border:1px solid #e5484d; border-radius:8px; padding:1rem 1.2rem;">Something in the form didn't validate — check the fields and submit again. Nothing was stored.</div>
+
+      <form class="intake" action="https://intake.titansignal.io/submit" method="post">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px; height:0; width:0; opacity:0;" aria-hidden="true">
         <label for="bf-name">Name</label>
         <input id="bf-name" name="name" type="text" required>
         <label for="bf-email">Email</label>
@@ -129,6 +133,14 @@
       <div class="mono" style="color: var(--text-muted); font-size: 0.75rem;">© 2026 Titan Signal Inc. | Bespoke Forecasting</div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search);
+      if (q.get('submitted') === '1') document.getElementById('intake-ok').style.display = 'block';
+      if (q.get('error') === '1') document.getElementById('intake-err').style.display = 'block';
+    })();
+  </script>
 
 </body>
 </html>
